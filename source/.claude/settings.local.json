@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(update-config)",
+      "Bash(Get-ChildItem -Path \"A:\\\\develop\\\\Factor\\\\main\" -Recurse -Filter \"*.csproj\")",
+      "Bash(Select-Object -First 20 FullName)",
+      "Bash(Get-ChildItem -Path \"A:\\\\develop\\\\Faktor\\\\main\\\\source\" -Directory)",
+      "Bash(Select-Object Name)",
+      "PowerShell(Get-ChildItem -Path \"A:\\\\develop\\\\Faktor\\\\main\\\\source\" -Recurse -Directory | ForEach-Object { $_.FullName })",
+      "PowerShell(Get-ChildItem -Path \"A:\\\\develop\\\\Faktor\\\\main\" -Recurse -Directory -Depth 3 | ForEach-Object { $_.FullName })",
+      "WebFetch(domain:lua-api.factorio.com)"
+    ]
+  }
+}

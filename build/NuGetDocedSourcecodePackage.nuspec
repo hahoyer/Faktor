@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
+    <metadata>
+        <id>$id$</id>
+        <version>$version$</version>
+        <developmentDependency>true</developmentDependency>
+        <authors>$authors$</authors>
+        <copyright>$copyright$</copyright>
+        <license type="expression">MIT</license>
+        <requireLicenseAcceptance>false</requireLicenseAcceptance>
+        <description>$description$</description>
+        <releaseNotes>$releaseNotes$</releaseNotes>
+        <dependencies>
+            <dependency id="JetBrains.Annotations" version="2024.3.0" include="all" />
+        </dependencies>
+        <readme>docs\$id$.md</readme>
+    </metadata>
+    <files>
+        <file src="$projectdir$\hw\**\*" target="contentFiles\any\any\hw" />
+        <file src="$projectdir$\$id$.md" target="docs\" />
+    </files>
+</package>

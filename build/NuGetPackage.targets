@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+
+    <Import Project="ApiKey.targets" />
+
+    <PropertyGroup>
+        <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+        <IsPublishable>False</IsPublishable>
+        <IncludeBuildOutput>false</IncludeBuildOutput>
+    </PropertyGroup>
+
+    <Import Project="CSharp.Library.targets" />
+
+    <Target Name="PostBuild" AfterTargets="GenerateNuspec">
+
+        <Exec
+            Condition="'$(Configuration)' == 'Release'"
+            Command="$(MSBuildThisFileDirectory)nuget.exe push $(PackageOutputPath)$(PackageId).$(PackageVersion).nupkg -Source https://api.nuget.org/v3/index.json -ForceEnglishOutput -SkipDuplicate -Verbosity quiet" />
+    </Target>
+
+
+</Project>
