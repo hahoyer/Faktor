@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetTypeEx>CSharp.Library</TargetTypeEx>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="hw.CompilerTools" Version="26.0.4" />
+    <PackageReference Include="hw.Helper.Core" Version="26.0.10" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="System.Text.Json" />
+    <Using Include="System.Text.Json.Serialization" />
+  </ItemGroup>
+
+</Project>

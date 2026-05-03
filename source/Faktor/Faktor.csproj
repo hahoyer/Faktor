@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetTypeEx>CSharp.WinExe</TargetTypeEx>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="hw.log4net" Version="26.0.0" />
+    <PackageReference Include="hw.UnitTest" Version="26.0.6" />
+    <PackageReference Include="log4net" Version="3.3.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Faktor.ApiLoader\Faktor.ApiLoader.csproj" />
+  </ItemGroup>
+
+</Project>
